@@ -1,0 +1,18 @@
+services:
+  jamendo:
+    build: .
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    volumes:
+      - .:/app
+      - /home/schmitz/snap/snapd-desktop-integration/253/Documents/mtg-jamendo-dataset/mtg-jamendo-dataset:/jamendo_data
+    working_dir: /app
+    command: python3 src/multiclass_jamendo/main.py
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

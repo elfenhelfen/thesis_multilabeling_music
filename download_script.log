@@ -1,0 +1,601 @@
+(base) eva@eva-Lenovo-YOGA-530-14IKB:/media/eva/T7/project/mtg_jamendo_dataset$ python3 scripts/download/download.py --dataset raw_30s --type melspecs melspecs_new --unpack --remove
+Downloading raw_30s from MTG Fast mirror
+Skipping melspecs_new/raw_30s_melspecs-00.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-01.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-02.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-03.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-04.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-05.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-06.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-07.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-08.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-09.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-10.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-11.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-12.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-13.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-14.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-15.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-16.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-17.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-18.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-19.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-20.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-21.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-22.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-23.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-24.tar (file already exists)
+Skipping melspecs_new/raw_30s_melspecs-25.tar (file already exists)
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-26.tar
+To: melspecs_new/raw_30s_melspecs-26.tar
+100%|██████████████████████████████████████| 2.34G/2.34G [21:24<00:00, 1.82MB/s]
+raw_30s_melspecs-26.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-27.tar
+To: melspecs_new/raw_30s_melspecs-27.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [14:32<00:00, 2.84MB/s]
+raw_30s_melspecs-27.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-28.tar
+To: melspecs_new/raw_30s_melspecs-28.tar
+100%|██████████████████████████████████████| 2.59G/2.59G [11:37<00:00, 3.72MB/s]
+raw_30s_melspecs-28.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-29.tar
+To: melspecs_new/raw_30s_melspecs-29.tar
+100%|██████████████████████████████████████| 2.50G/2.50G [18:43<00:00, 2.22MB/s]
+raw_30s_melspecs-29.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-30.tar
+To: melspecs_new/raw_30s_melspecs-30.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [12:39<00:00, 3.21MB/s]
+raw_30s_melspecs-30.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-31.tar
+To: melspecs_new/raw_30s_melspecs-31.tar
+100%|██████████████████████████████████████| 2.45G/2.45G [12:34<00:00, 3.25MB/s]
+raw_30s_melspecs-31.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-32.tar
+To: melspecs_new/raw_30s_melspecs-32.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [12:27<00:00, 3.32MB/s]
+raw_30s_melspecs-32.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-33.tar
+To: melspecs_new/raw_30s_melspecs-33.tar
+100%|██████████████████████████████████████| 2.29G/2.29G [11:30<00:00, 3.33MB/s]
+raw_30s_melspecs-33.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-34.tar
+To: melspecs_new/raw_30s_melspecs-34.tar
+100%|██████████████████████████████████████| 2.49G/2.49G [13:17<00:00, 3.12MB/s]
+raw_30s_melspecs-34.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-35.tar
+To: melspecs_new/raw_30s_melspecs-35.tar
+100%|██████████████████████████████████████| 2.49G/2.49G [13:25<00:00, 3.09MB/s]
+raw_30s_melspecs-35.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-36.tar
+To: melspecs_new/raw_30s_melspecs-36.tar
+100%|██████████████████████████████████████| 2.34G/2.34G [15:24<00:00, 2.53MB/s]
+raw_30s_melspecs-36.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-37.tar
+To: melspecs_new/raw_30s_melspecs-37.tar
+100%|██████████████████████████████████████| 2.39G/2.39G [11:39<00:00, 3.42MB/s]
+raw_30s_melspecs-37.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-38.tar
+To: melspecs_new/raw_30s_melspecs-38.tar
+100%|██████████████████████████████████████| 2.47G/2.47G [10:13<00:00, 4.03MB/s]
+raw_30s_melspecs-38.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-39.tar
+To: melspecs_new/raw_30s_melspecs-39.tar
+100%|██████████████████████████████████████| 2.42G/2.42G [12:21<00:00, 3.27MB/s]
+raw_30s_melspecs-39.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-40.tar
+To: melspecs_new/raw_30s_melspecs-40.tar
+100%|██████████████████████████████████████| 2.52G/2.52G [11:36<00:00, 3.62MB/s]
+raw_30s_melspecs-40.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-41.tar
+To: melspecs_new/raw_30s_melspecs-41.tar
+100%|██████████████████████████████████████| 2.51G/2.51G [13:26<00:00, 3.11MB/s]
+raw_30s_melspecs-41.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-42.tar
+To: melspecs_new/raw_30s_melspecs-42.tar
+100%|██████████████████████████████████████| 2.50G/2.50G [11:24<00:00, 3.65MB/s]
+raw_30s_melspecs-42.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-43.tar
+To: melspecs_new/raw_30s_melspecs-43.tar
+100%|██████████████████████████████████████| 2.52G/2.52G [17:17<00:00, 2.43MB/s]
+raw_30s_melspecs-43.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-44.tar
+To: melspecs_new/raw_30s_melspecs-44.tar
+100%|██████████████████████████████████████| 2.35G/2.35G [14:02<00:00, 2.79MB/s]
+raw_30s_melspecs-44.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-45.tar
+To: melspecs_new/raw_30s_melspecs-45.tar
+100%|██████████████████████████████████████| 2.43G/2.43G [14:59<00:00, 2.71MB/s]
+raw_30s_melspecs-45.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-46.tar
+To: melspecs_new/raw_30s_melspecs-46.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [11:55<00:00, 3.41MB/s]
+raw_30s_melspecs-46.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-47.tar
+To: melspecs_new/raw_30s_melspecs-47.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [12:14<00:00, 3.38MB/s]
+raw_30s_melspecs-47.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-48.tar
+To: melspecs_new/raw_30s_melspecs-48.tar
+100%|██████████████████████████████████████| 2.53G/2.53G [12:36<00:00, 3.35MB/s]
+raw_30s_melspecs-48.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-49.tar
+To: melspecs_new/raw_30s_melspecs-49.tar
+100%|██████████████████████████████████████| 2.30G/2.30G [12:09<00:00, 3.16MB/s]
+raw_30s_melspecs-49.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-50.tar
+To: melspecs_new/raw_30s_melspecs-50.tar
+100%|██████████████████████████████████████| 2.29G/2.29G [12:47<00:00, 2.98MB/s]
+raw_30s_melspecs-50.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-51.tar
+To: melspecs_new/raw_30s_melspecs-51.tar
+100%|██████████████████████████████████████| 2.59G/2.59G [14:43<00:00, 2.93MB/s]
+raw_30s_melspecs-51.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-52.tar
+To: melspecs_new/raw_30s_melspecs-52.tar
+100%|██████████████████████████████████████| 2.45G/2.45G [13:46<00:00, 2.97MB/s]
+raw_30s_melspecs-52.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-53.tar
+To: melspecs_new/raw_30s_melspecs-53.tar
+100%|██████████████████████████████████████| 2.46G/2.46G [13:24<00:00, 3.06MB/s]
+raw_30s_melspecs-53.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-54.tar
+To: melspecs_new/raw_30s_melspecs-54.tar
+100%|██████████████████████████████████████| 2.55G/2.55G [15:11<00:00, 2.79MB/s]
+raw_30s_melspecs-54.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-55.tar
+To: melspecs_new/raw_30s_melspecs-55.tar
+100%|██████████████████████████████████████| 2.68G/2.68G [14:39<00:00, 3.05MB/s]
+raw_30s_melspecs-55.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-56.tar
+To: melspecs_new/raw_30s_melspecs-56.tar
+100%|██████████████████████████████████████| 2.77G/2.77G [15:40<00:00, 2.95MB/s]
+raw_30s_melspecs-56.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-57.tar
+To: melspecs_new/raw_30s_melspecs-57.tar
+100%|██████████████████████████████████████| 2.52G/2.52G [14:00<00:00, 3.00MB/s]
+raw_30s_melspecs-57.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-58.tar
+To: melspecs_new/raw_30s_melspecs-58.tar
+100%|██████████████████████████████████████| 2.57G/2.57G [13:31<00:00, 3.17MB/s]
+raw_30s_melspecs-58.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-59.tar
+To: melspecs_new/raw_30s_melspecs-59.tar
+100%|██████████████████████████████████████| 2.60G/2.60G [13:01<00:00, 3.33MB/s]
+raw_30s_melspecs-59.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-60.tar
+To: melspecs_new/raw_30s_melspecs-60.tar
+100%|██████████████████████████████████████| 2.69G/2.69G [13:34<00:00, 3.30MB/s]
+raw_30s_melspecs-60.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-61.tar
+To: melspecs_new/raw_30s_melspecs-61.tar
+100%|██████████████████████████████████████| 2.55G/2.55G [11:14<00:00, 3.79MB/s]
+raw_30s_melspecs-61.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-62.tar
+To: melspecs_new/raw_30s_melspecs-62.tar
+100%|██████████████████████████████████████| 2.47G/2.47G [11:00<00:00, 3.74MB/s]
+raw_30s_melspecs-62.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-63.tar
+To: melspecs_new/raw_30s_melspecs-63.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [11:24<00:00, 3.57MB/s]
+raw_30s_melspecs-63.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-64.tar
+To: melspecs_new/raw_30s_melspecs-64.tar
+100%|██████████████████████████████████████| 2.54G/2.54G [13:36<00:00, 3.11MB/s]
+raw_30s_melspecs-64.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-65.tar
+To: melspecs_new/raw_30s_melspecs-65.tar
+100%|██████████████████████████████████████| 2.22G/2.22G [11:16<00:00, 3.29MB/s]
+raw_30s_melspecs-65.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-66.tar
+To: melspecs_new/raw_30s_melspecs-66.tar
+100%|██████████████████████████████████████| 2.19G/2.19G [09:55<00:00, 3.67MB/s]
+raw_30s_melspecs-66.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-67.tar
+To: melspecs_new/raw_30s_melspecs-67.tar
+100%|██████████████████████████████████████| 2.36G/2.36G [11:47<00:00, 3.34MB/s]
+raw_30s_melspecs-67.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-68.tar
+To: melspecs_new/raw_30s_melspecs-68.tar
+100%|██████████████████████████████████████| 2.27G/2.27G [10:37<00:00, 3.56MB/s]
+raw_30s_melspecs-68.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-69.tar
+To: melspecs_new/raw_30s_melspecs-69.tar
+100%|██████████████████████████████████████| 2.36G/2.36G [12:07<00:00, 3.24MB/s]
+raw_30s_melspecs-69.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-70.tar
+To: melspecs_new/raw_30s_melspecs-70.tar
+100%|██████████████████████████████████████| 2.50G/2.50G [13:58<00:00, 2.98MB/s]
+raw_30s_melspecs-70.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-71.tar
+To: melspecs_new/raw_30s_melspecs-71.tar
+100%|██████████████████████████████████████| 2.25G/2.25G [12:17<00:00, 3.05MB/s]
+raw_30s_melspecs-71.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-72.tar
+To: melspecs_new/raw_30s_melspecs-72.tar
+100%|██████████████████████████████████████| 2.45G/2.45G [13:22<00:00, 3.05MB/s]
+raw_30s_melspecs-72.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-73.tar
+To: melspecs_new/raw_30s_melspecs-73.tar
+100%|██████████████████████████████████████| 2.34G/2.34G [12:01<00:00, 3.24MB/s]
+raw_30s_melspecs-73.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-74.tar
+To: melspecs_new/raw_30s_melspecs-74.tar
+100%|██████████████████████████████████████| 2.51G/2.51G [17:47<00:00, 2.35MB/s]
+raw_30s_melspecs-74.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-75.tar
+To: melspecs_new/raw_30s_melspecs-75.tar
+100%|██████████████████████████████████████| 2.51G/2.51G [11:38<00:00, 3.60MB/s]
+raw_30s_melspecs-75.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-76.tar
+To: melspecs_new/raw_30s_melspecs-76.tar
+100%|██████████████████████████████████████| 2.49G/2.49G [13:17<00:00, 3.12MB/s]
+raw_30s_melspecs-76.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-77.tar
+To: melspecs_new/raw_30s_melspecs-77.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [12:07<00:00, 3.36MB/s]
+raw_30s_melspecs-77.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-78.tar
+To: melspecs_new/raw_30s_melspecs-78.tar
+100%|██████████████████████████████████████| 2.40G/2.40G [10:10<00:00, 3.92MB/s]
+raw_30s_melspecs-78.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-79.tar
+To: melspecs_new/raw_30s_melspecs-79.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [10:03<00:00, 4.10MB/s]
+raw_30s_melspecs-79.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-80.tar
+To: melspecs_new/raw_30s_melspecs-80.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [11:35<00:00, 3.51MB/s]
+raw_30s_melspecs-80.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-81.tar
+To: melspecs_new/raw_30s_melspecs-81.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [11:12<00:00, 3.63MB/s]
+raw_30s_melspecs-81.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-82.tar
+To: melspecs_new/raw_30s_melspecs-82.tar
+100%|██████████████████████████████████████| 2.39G/2.39G [11:54<00:00, 3.35MB/s]
+raw_30s_melspecs-82.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-83.tar
+To: melspecs_new/raw_30s_melspecs-83.tar
+100%|██████████████████████████████████████| 2.46G/2.46G [10:44<00:00, 3.81MB/s]
+raw_30s_melspecs-83.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-84.tar
+To: melspecs_new/raw_30s_melspecs-84.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [09:50<00:00, 4.20MB/s]
+raw_30s_melspecs-84.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-85.tar
+To: melspecs_new/raw_30s_melspecs-85.tar
+100%|██████████████████████████████████████| 2.50G/2.50G [04:54<00:00, 8.48MB/s]
+raw_30s_melspecs-85.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-86.tar
+To: melspecs_new/raw_30s_melspecs-86.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [05:20<00:00, 7.75MB/s]
+raw_30s_melspecs-86.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-87.tar
+To: melspecs_new/raw_30s_melspecs-87.tar
+100%|██████████████████████████████████████| 2.46G/2.46G [06:07<00:00, 6.70MB/s]
+raw_30s_melspecs-87.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-88.tar
+To: melspecs_new/raw_30s_melspecs-88.tar
+100%|██████████████████████████████████████| 2.47G/2.47G [04:48<00:00, 8.57MB/s]
+raw_30s_melspecs-88.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-89.tar
+To: melspecs_new/raw_30s_melspecs-89.tar
+100%|██████████████████████████████████████| 2.43G/2.43G [08:52<00:00, 4.57MB/s]
+raw_30s_melspecs-89.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-90.tar
+To: melspecs_new/raw_30s_melspecs-90.tar
+100%|██████████████████████████████████████| 2.36G/2.36G [10:36<00:00, 3.71MB/s]
+raw_30s_melspecs-90.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-91.tar
+To: melspecs_new/raw_30s_melspecs-91.tar
+100%|██████████████████████████████████████| 2.43G/2.43G [09:33<00:00, 4.24MB/s]
+raw_30s_melspecs-91.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-92.tar
+To: melspecs_new/raw_30s_melspecs-92.tar
+100%|██████████████████████████████████████| 2.42G/2.42G [09:21<00:00, 4.31MB/s]
+raw_30s_melspecs-92.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-93.tar
+To: melspecs_new/raw_30s_melspecs-93.tar
+100%|██████████████████████████████████████| 2.70G/2.70G [09:51<00:00, 4.56MB/s]
+raw_30s_melspecs-93.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-94.tar
+To: melspecs_new/raw_30s_melspecs-94.tar
+100%|██████████████████████████████████████| 2.55G/2.55G [09:27<00:00, 4.49MB/s]
+raw_30s_melspecs-94.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-95.tar
+To: melspecs_new/raw_30s_melspecs-95.tar
+100%|██████████████████████████████████████| 2.44G/2.44G [08:24<00:00, 4.84MB/s]
+raw_30s_melspecs-95.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-96.tar
+To: melspecs_new/raw_30s_melspecs-96.tar
+100%|██████████████████████████████████████| 2.48G/2.48G [09:30<00:00, 4.36MB/s]
+raw_30s_melspecs-96.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-97.tar
+To: melspecs_new/raw_30s_melspecs-97.tar
+100%|██████████████████████████████████████| 2.40G/2.40G [07:56<00:00, 5.03MB/s]
+raw_30s_melspecs-97.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-98.tar
+To: melspecs_new/raw_30s_melspecs-98.tar
+100%|██████████████████████████████████████| 2.51G/2.51G [08:50<00:00, 4.73MB/s]
+raw_30s_melspecs-98.tar checksum OK
+Downloading...
+From: https://cdn.freesound.org/mtg-jamendo/raw_30s/melspecs/raw_30s_melspecs-99.tar
+To: melspecs_new/raw_30s_melspecs-99.tar
+100%|██████████████████████████████████████| 2.43G/2.43G [10:51<00:00, 3.73MB/s]
+raw_30s_melspecs-99.tar checksum OK
+Download complete
+Unpacking tar archives
+Unpacking melspecs_new/raw_30s_melspecs-00.tar
+raw_30s_melspecs-00.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-01.tar
+raw_30s_melspecs-01.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-02.tar
+raw_30s_melspecs-02.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-03.tar
+raw_30s_melspecs-03.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-04.tar
+raw_30s_melspecs-04.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-05.tar
+raw_30s_melspecs-05.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-06.tar
+raw_30s_melspecs-06.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-07.tar
+raw_30s_melspecs-07.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-08.tar
+raw_30s_melspecs-08.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-09.tar
+raw_30s_melspecs-09.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-10.tar
+raw_30s_melspecs-10.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-11.tar
+raw_30s_melspecs-11.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-12.tar
+raw_30s_melspecs-12.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-13.tar
+raw_30s_melspecs-13.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-14.tar
+raw_30s_melspecs-14.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-15.tar
+raw_30s_melspecs-15.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-16.tar
+raw_30s_melspecs-16.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-17.tar
+raw_30s_melspecs-17.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-18.tar
+raw_30s_melspecs-18.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-19.tar
+raw_30s_melspecs-19.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-20.tar
+raw_30s_melspecs-20.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-21.tar
+raw_30s_melspecs-21.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-22.tar
+raw_30s_melspecs-22.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-23.tar
+raw_30s_melspecs-23.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-24.tar
+raw_30s_melspecs-24.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-25.tar
+raw_30s_melspecs-25.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-26.tar
+raw_30s_melspecs-26.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-27.tar
+raw_30s_melspecs-27.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-28.tar
+raw_30s_melspecs-28.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-29.tar
+raw_30s_melspecs-29.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-30.tar
+raw_30s_melspecs-30.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-31.tar
+raw_30s_melspecs-31.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-32.tar
+raw_30s_melspecs-32.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-33.tar
+raw_30s_melspecs-33.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-34.tar
+raw_30s_melspecs-34.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-35.tar
+raw_30s_melspecs-35.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-36.tar
+raw_30s_melspecs-36.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-37.tar
+raw_30s_melspecs-37.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-38.tar
+raw_30s_melspecs-38.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-39.tar
+raw_30s_melspecs-39.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-40.tar
+raw_30s_melspecs-40.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-41.tar
+raw_30s_melspecs-41.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-42.tar
+raw_30s_melspecs-42.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-43.tar
+raw_30s_melspecs-43.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-44.tar
+raw_30s_melspecs-44.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-45.tar
+raw_30s_melspecs-45.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-46.tar
+raw_30s_melspecs-46.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-47.tar
+raw_30s_melspecs-47.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-48.tar
+raw_30s_melspecs-48.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-49.tar
+raw_30s_melspecs-49.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-50.tar
+raw_30s_melspecs-50.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-51.tar
+raw_30s_melspecs-51.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-52.tar
+raw_30s_melspecs-52.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-53.tar
+raw_30s_melspecs-53.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-54.tar
+raw_30s_melspecs-54.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-55.tar
+raw_30s_melspecs-55.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-56.tar
+raw_30s_melspecs-56.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-57.tar
+raw_30s_melspecs-57.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-58.tar
+raw_30s_melspecs-58.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-59.tar
+raw_30s_melspecs-59.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-60.tar
+raw_30s_melspecs-60.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-61.tar
+raw_30s_melspecs-61.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-62.tar
+raw_30s_melspecs-62.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-63.tar
+raw_30s_melspecs-63.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-64.tar
+raw_30s_melspecs-64.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-65.tar
+raw_30s_melspecs-65.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-66.tar
+raw_30s_melspecs-66.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-67.tar
+raw_30s_melspecs-67.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-68.tar
+raw_30s_melspecs-68.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-69.tar
+raw_30s_melspecs-69.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-70.tar
+raw_30s_melspecs-70.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-71.tar
+raw_30s_melspecs-71.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-72.tar
+raw_30s_melspecs-72.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-73.tar
+raw_30s_melspecs-73.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-74.tar
+raw_30s_melspecs-74.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-75.tar
+raw_30s_melspecs-75.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-76.tar
+raw_30s_melspecs-76.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-77.tar
+raw_30s_melspecs-77.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-78.tar
+raw_30s_melspecs-78.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-79.tar
+raw_30s_melspecs-79.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-80.tar
+raw_30s_melspecs-80.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-81.tar
+raw_30s_melspecs-81.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-82.tar
+raw_30s_melspecs-82.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-83.tar
+raw_30s_melspecs-83.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-84.tar
+raw_30s_melspecs-84.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-85.tar
+raw_30s_melspecs-85.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-86.tar
+raw_30s_melspecs-86.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-87.tar
+raw_30s_melspecs-87.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-88.tar
+raw_30s_melspecs-88.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-89.tar
+raw_30s_melspecs-89.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-90.tar
+raw_30s_melspecs-90.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-91.tar
+raw_30s_melspecs-91.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-92.tar
+raw_30s_melspecs-92.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-93.tar
+raw_30s_melspecs-93.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-94.tar
+raw_30s_melspecs-94.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-95.tar
+raw_30s_melspecs-95.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-96.tar
+raw_30s_melspecs-96.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-97.tar
+raw_30s_melspecs-97.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-98.tar
+raw_30s_melspecs-98.tar track checksums OK
+Unpacking melspecs_new/raw_30s_melspecs-99.tar
+raw_30s_melspecs-99.tar track checksums OK
+Unpacking complete

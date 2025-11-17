@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "multiclass-jamendo"
+version = "0.1.0"
+description = ""
+authors = ["Eva Schmitz <evaschmitz95@outlook.de>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.12"
+tqdm = ">=4.67.1,<5.0.0"
+pandas = ">=2.2.3,<3.0.0"
+notebook = "^7.4.3"
+numpy = ">=1.26.0,<1.27.0"
+librosa = ">=0.10.2.post1,<0.11.0"
+python-dotenv = ">=1.1.0,<2.0.0"
+matplotlib = ">=3.10.1,<4.0.0"
+pydot = "^4.0.0"
+graphviz = "^0.20.3"
+tensorflow-cpu = ">=2.16,<2.18"
+
+[[tool.poetry.packages]]
+include = "multiclass_jamendo"
+from = "src"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

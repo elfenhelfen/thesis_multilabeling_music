@@ -1,0 +1,11 @@
+# Python-Umgebung
+.venv/
+
+# Logs (Ordner)
+.log/
+
+# IDE Settings (JetBrains, PhpStorm, PyCharm, etc.)
+.idea/
+
+# Umgebungsvariablen
+.env
